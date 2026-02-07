@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites Menu</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+        }
+
+        .header {
+            background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+            
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+        }
+
+        .header p {
+            font-size: 18px;
+        }
+
+        .menu-container {
+            width: 90%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid #ddd;
+        }
+
+        h2 {
+            color: #d35400;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        li {
+            padding: 5px;
+            font-size: 16px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f4b183;
+        }
+
+        .footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 28px;
+            }
+
+            th, td {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .menu-container {
+                padding: 10px;
+            }
+
+            li {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Delicious Bites</h1>
+        <p>Fresh • Tasty • Affordable</p>
+    </div>
+
+    <div class="menu-container">
+
+        <h2>Starters</h2>
+        <ul>
+            <li>Vegetable Soup</li>
+            <li>Paneer Tikka</li>
+            <li>Chicken 65</li>
+            <li>French Fries</li>
+        </ul>
+
+        <h2>Main Course</h2>
+        <table>
+            <tr>
+                <th>Dish Name</th>
+                <th>Type</th>
+                <th>Price (₹)</th>
+            </tr>
+            <tr>
+                <td>Veg Biryani</td>
+                <td>Veg</td>
+                <td>180</td>
+            </tr>
+            <tr>
+                <td>Chicken Biryani</td>
+                <td>Non-Veg</td>
+                <td>250</td>
+            </tr>
+            <tr>
+                <td>Paneer Butter Masala with Naan</td>
+                <td>Veg</td>
+                <td>220</td>
+            </tr>
+        </table>
+
+        <h2>Desserts</h2>
+        <ul>
+            <li>Gulab Jamun</li>
+            <li>Ice Cream</li>
+            <li>Chocolate Brownie</li>
+        </ul>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Delicious Bites | Contact: 9876543210
+    </div>
+
+</body>
+</html>
